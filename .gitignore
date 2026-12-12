@@ -208,6 +208,11 @@ cython_debug/
 # Temporary file for partial code execution
 tempCodeRunnerFile.py
 
+# Mini-Forge local state and generated outputs
+data/
+outbox/
+logs/
+
 # Ruff stuff:
 .ruff_cache/
 
