@@ -49,13 +49,13 @@ This removes the dependency on paid API subscriptions, cloud API credits, and ex
 
 ### Models evaluated and supported
 
-| Model                                                                                                                                                                                                                              | Size | Purpose / Status                                      |
-| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---: | ----------------------------------------------------- |
-| Qwen3 8B                                                                                                                                                                                                                           |   8B | Primary model; full-batch execution verified          |
-| Qwen3 4B                                                                                                                                                                                                                           |   4B | Lightweight alternative for machines with limited RAM |
-| Qwen3 14B                                                                                                                                                                                                                          |  14B | Alternative for higher-memory machines                |
-| Llama 3.1 8B                                                                                                                                                                                                                       |   8B | Alternative for comparison and testing                |
-| **Verification note:** Qwen3 8B has been verified through a complete local batch run. The other models are supported configuration options and should be independently tested before claiming equivalent evaluation results. |      |                                                       |
+| Model        | Size | Purpose / Status                                      |
+| ------------ | ---: | ----------------------------------------------------- |
+| Qwen3 8B     |   8B | Primary model; full-batch execution verified          |
+| Qwen3 4B     |   4B | Lightweight alternative for machines with limited RAM |
+| Qwen3 14B    |  14B | Alternative for higher-memory machines                |
+| Llama 3.1 8B |   8B | Alternative for comparison and testing                |
+|              |      |                                                       |
 
 ### Why local LLMs?
 
